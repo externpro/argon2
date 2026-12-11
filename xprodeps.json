@@ -1,0 +1,13 @@
+{
+  "format_version": 1,
+  "catalog": "externpro/argon2",
+  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
+  "nodes": {
+    "argon2": {"repo": "github.com/externpro/argon2", "tag": "xpv20210625.7", "manifest_sha256": "05bfbf84f7590ba0c1e35145f2bb79572f7f27d3102d14c1b2928d2aa195354c", "origin": "catalog", "desc": "The reference C implementation of the Argon2, the password-hashing function that won the Password Hashing Competition (PHC)", "license": "[CC0-1.0 OR Apache-2.0](https://github.com/P-H-C/phc-winner-argon2/blob/master/LICENSE 'dual licensed under Creative Commons Zero v1.0 Universal and Apache License, Version 2.0')", "web": "https://www.password-hashing.net", "upstream": "github.com/P-H-C/phc-winner-argon2", "xpdiff": "intro", "base": "20210625"},
+    "Threads": {"repo": "github.com/externpro/Threads", "tag": "xpv1.0.4", "manifest_sha256": "0b2958ff43e4e370713bdf46c76cba4c5a295b47629945a776e0b5aabb837043", "origin": "catalog", "desc": "Finds and determines the thread library of the system for multithreading support", "license": "[LGPL-2.1-or-later](https://spdx.org/licenses/LGPL-2.1-or-later.html 'GNU Lesser General Public License v2.1 or later')", "web": "https://cmake.org/cmake/help/latest/module/FindThreads.html", "xpdiff": "bin", "base": "v0"}
+  },
+  "edges": [
+    {"dependent": "argon2", "dependency": "Threads", "kind": "dep", "expected": {"repo": "github.com/externpro/Threads", "tag": "xpv1.0.4", "manifest_sha256": "0b2958ff43e4e370713bdf46c76cba4c5a295b47629945a776e0b5aabb837043"}, "mismatch": false}
+  ]
+}
